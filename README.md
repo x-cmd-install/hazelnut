@@ -48,12 +48,12 @@ Total: **11,972** lines of code across **27** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 6 | 1 | 0 | 1 | 12 |
-| last60d | 2026-10-05 | 2 | 10 | 1 | 1 | 1 | 12 |
-| 90d | 2026-09-05 | 2 | 10 | 1 | 2 | 1 | 12 |
-| last180d | 2026-06-07 | 3 | 11 | 1 | 4 | 1 | 15 |
-| 360d | 2025-12-09 | 49 | 17 | 1 | 7 | 1 | 209 |
-| last720d | 2024-12-14 | 49 | 17 | 1 | 7 | 1 | 211 |
+| 30d | 2026-11-05 | 2 | 6 | 1 | 0 | 1 | 12 |
+| last60d | 2026-10-06 | 2 | 10 | 1 | 1 | 1 | 12 |
+| 90d | 2026-09-06 | 2 | 10 | 1 | 2 | 1 | 12 |
+| last180d | 2026-06-08 | 3 | 11 | 1 | 4 | 1 | 15 |
+| 360d | 2025-12-10 | 49 | 17 | 1 | 7 | 1 | 209 |
+| last720d | 2024-12-15 | 49 | 17 | 1 | 7 | 1 | 211 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for hazelnut lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:19:21Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:36:12Z._
