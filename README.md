@@ -38,7 +38,7 @@ Total: **11,972** lines of code across **27** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 339 · **Forks**: 16 · **Open issues**: 8 · **Contributors**: 4
+- **Stars**: 340 · **Forks**: 15 · **Open issues**: 8 · **Contributors**: 4
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **11,972** lines of code across **27** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 6 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-07 | 2 | 10 | 1 | 1 | 1 | 0 |
-| 90d | 2026-09-07 | 2 | 10 | 1 | 2 | 1 | 0 |
-| last180d | 2026-06-09 | 3 | 11 | 1 | 4 | 1 | 0 |
-| 360d | 2025-12-11 | 49 | 17 | 1 | 7 | 1 | 0 |
-| last720d | 2024-12-16 | 49 | 17 | 1 | 7 | 1 | 211 |
+| 30d | 2026-11-08 | 2 | 6 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-09 | 2 | 10 | 1 | 1 | 1 | 12 |
+| 90d | 2026-09-09 | 2 | 10 | 1 | 2 | 1 | 12 |
+| last180d | 2026-06-11 | 3 | 11 | 1 | 4 | 1 | 15 |
+| 360d | 2025-12-13 | 49 | 17 | 1 | 7 | 1 | 209 |
+| last720d | 2024-12-18 | 49 | 17 | 1 | 7 | 1 | 211 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for hazelnut lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:26:11Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:01:16Z._
