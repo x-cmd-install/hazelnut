@@ -14,12 +14,12 @@ x install hazelnut
 
 ## Code insight
 
-Total: **11,972** lines of code across **27** files in the top 5 languages.
+Total: **11,514** lines of code across **27** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 7,630 | 324 | 1,052 | 21 |
-| Json | 4,255 | 0 | 0 | 3 |
+| Json | 3,797 | 0 | 0 | 3 |
 | Toml | 55 | 7 | 11 | 1 |
 | Xml | 21 | 0 | 0 | 1 |
 | JavaScript | 8 | 2 | 1 | 1 |
@@ -33,7 +33,7 @@ Total: **11,972** lines of code across **27** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.3.2` (2026-11-09)
-- **Last commit**: 2026-11-09
+- **Last commit**: 2026-12-09
 - **Assets in release**: 7
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **11,972** lines of code across **27** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 17 · **Open PRs**: 1 · **Closed issues**: 7 · **Open issues**: 1 · **Commits**: 211
+- **Releases**: 49 · **Merged PRs**: 18 · **Open PRs**: 0 · **Closed issues**: 7 · **Open issues**: 1 · **Commits**: 212
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 6 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-09 | 2 | 10 | 1 | 1 | 1 | 12 |
-| 90d | 2026-09-09 | 2 | 10 | 1 | 2 | 1 | 12 |
-| last180d | 2026-06-11 | 3 | 11 | 1 | 4 | 1 | 15 |
-| 360d | 2025-12-13 | 49 | 17 | 1 | 7 | 1 | 209 |
-| last720d | 2024-12-18 | 49 | 17 | 1 | 7 | 1 | 211 |
+| 30d | 2026-11-09 | 2 | 1 | 0 | 0 | 1 | 1 |
+| last60d | 2026-10-10 | 2 | 11 | 0 | 1 | 1 | 13 |
+| 90d | 2026-09-10 | 2 | 11 | 0 | 2 | 1 | 13 |
+| last180d | 2026-06-12 | 3 | 12 | 0 | 4 | 1 | 16 |
+| 360d | 2025-12-14 | 49 | 18 | 0 | 7 | 1 | 210 |
+| last720d | 2024-12-19 | 49 | 18 | 0 | 7 | 1 | 212 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for hazelnut lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:01:16Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:07:27Z._
